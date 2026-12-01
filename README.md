@@ -15,6 +15,4 @@ List of libraries from the author 'skdev'.
 
 A graphics library that allows you to create windows with stylized content. The content uses its own OrvexForm markup.
 
-<p align="center">
-  <a href="https://github.com/iamtowvee/orvex"><img src="https://img.shields.io/badge/REPOSITORY-green?style=for-the-badge" alt="LICENSE"></a>
-</p>
+<p align="center"><a href="https://github.com/iamtowvee/orvex"><img alt="Repository" src="https://img.shields.io/badge/Repository-green?style=for-the-badge"/></a>&nbsp;<a href="https://github.com/iamtowvee/orvex/releases"><img alt="Releases" src="https://img.shields.io/badge/Releases-purple?style=for-the-badge"/></a>&nbsp;<a href="https://github.com/iamtowvee/orvex/blob/main/LICENSE"><img alt="LICENSE" src="https://img.shields.io/badge/License-gray?style=for-the-badge"/></a></p>
